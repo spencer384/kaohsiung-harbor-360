@@ -1,0 +1,24 @@
+{
+  "name": "kaohsiung-harbor-360",
+  "version": "1.0.0",
+  "description": "《打狗時光機》高雄港 360° 古今對比互動網頁",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "three": "^0.165.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.165.0",
+    "terser": "^5.51.4",
+    "typescript": "^5.5.0",
+    "vite": "^5.3.0"
+  },
+  "allowScripts": {
+    "esbuild@0.21.5": true
+  }
+}
